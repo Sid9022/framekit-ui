@@ -244,9 +244,11 @@ function render(meta, body, { noindex = false } = {}) {
     .filter(Boolean)
     .map((l) => `    ${l}`)
     .join('\n')
+  // Use function replacements so $ in head/body (e.g. a '$' currency default) is not
+  // treated as a special String.replace token such as $' or $1.
   return base
-    .replace(/(<meta\s+name="viewport"[^>]*>)/, `$1\n    <!--seo-head-->\n${headTags}\n    <!--/seo-head-->`)
-    .replace('<div id="root"></div>', `<div id="root"><!--seo-shell--><div id="seo-shell">${header}<main>${body}</main>${footer}</div><!--/seo-shell--></div>`)
+    .replace(/(<meta\s+name="viewport"[^>]*>)/, (_, m) => `${m}\n    <!--seo-head-->\n${headTags}\n    <!--/seo-head-->`)
+    .replace('<div id="root"></div>', () => `<div id="root"><!--seo-shell--><div id="seo-shell">${header}<main>${body}</main>${footer}</div><!--/seo-shell--></div>`)
 }
 
 function write(rel, html) {
