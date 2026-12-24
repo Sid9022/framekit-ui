@@ -135,7 +135,7 @@ npm run dev    # http://localhost:5173
 
 ## Credits
 
-Built by **Siddhant Pal** · [LinkedIn](https://www.linkedin.com/in/siddhantpal9082) · [X](https://x.com/siddhantpal9022)
+Built by **Siddhant Pal** · [LinkedIn](https://www.linkedin.com/in/siddhantpal9082) · [X](https://x.com/TechxSiddhant)
 
 Thanks to everyone who has contributed:
 

@@ -14,6 +14,6 @@ export const SITE = {
   creator: {
     name: 'Siddhant Pal',
     linkedin: 'https://www.linkedin.com/in/siddhantpal9082',
-    x: 'https://x.com/siddhantpal9022',
+    x: 'https://x.com/TechxSiddhant',
   },
 } as const
